@@ -1,0 +1,95 @@
+header.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+header.header ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+header.header li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.round-button {
+    background-color: #a2a2a2;
+    border: none;
+    color: white;
+    width: 60px;
+    height: 60px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+
+.container {
+    display: flex;
+    gap: 10px;
+}
+
+.round-button2 {
+    background-color: #686868;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+}
+
+@media (min-width: 500px) {
+    .Seccion-Imagenes {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 20px;
+        margin: 20px;
+        height: 520px;
+    }
+
+    .Imagen_Principal {
+        grid-column: 1 / 2;
+        grid-row: 1 / 3;
+        border-radius: 12px;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .Imagen_Principal img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+}
+.Imagenes_Secundarias {
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    height: 250px;   
+}
+
+.Imagenes_Secundarias img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
